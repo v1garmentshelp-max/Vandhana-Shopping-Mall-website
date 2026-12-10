@@ -18,6 +18,6 @@ export default function DeliveryEstimate({ pincode, method, cartKey, onBlocked }
   }, [pincode, method, cartKey, retry, onBlocked]);
   return <div className="v1-delivery-estimate" data-status={result?.status} aria-live="polite" aria-busy={loading}>
     <strong>Delivery availability &amp; timing</strong>
-    {!/^[1-9]\d{5}$/.test(pincode) ? <p>Enter your PIN code to check delivery.</p> : loading ? <p>Checking courier availability…</p> : result ? <><p>{result.message}</p>{result.source && <small>Carrier estimate via {result.source}. This is an estimate, not a guaranteed delivery date.</small>}{result.serviceable === null && <p><button type="button" onClick={() => setRetry(count => count + 1)}>Retry delivery check</button></p>}</> : <p>Your estimate appears when your cart is ready.</p>}
+    {!/^[1-9]\d{5}$/.test(pincode) ? <p>Enter your PIN code to check delivery.</p> : loading ? <p>Checking delivery details…</p> : result ? <><p>{result.message}</p>{result.source && <small>Delivery estimate: {result.source}. Timing is not guaranteed.</small>}{result.serviceable === null && <p><button type="button" onClick={() => setRetry(count => count + 1)}>Refresh delivery information</button></p>}</> : <p>Your estimate appears when your cart is ready.</p>}
   </div>;
 }

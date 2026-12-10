@@ -8,8 +8,8 @@ export function customerStatus(value?: string) {
     REQUESTED: 'Awaiting store review', APPROVED: 'Approved', RECEIVED: 'Received', COMPLETED: 'Completed', REJECTED: 'Not approved',
     'PENDING REFUND': 'Refund pending', 'NOT DUE': 'No cash refund due', 'NOT REQUIRED': 'No cash refund due',
     PROCESSED: 'Refund processed', 'REVIEW REQUIRED': 'Store review in progress', FAILED: 'The store is checking this update',
-    'OUT FOR DELIVERY': 'Out for delivery', 'OUT FOR PICKUP': 'Courier pickup in progress', 'PICKUP SCHEDULED': 'Pickup scheduled',
-    'AWB ASSIGNED': 'Courier assigned', NEW: 'Preparing your order', CREATED: 'Preparing your order', UNDELIVERED: 'Delivery needs another attempt'
+    'OUT FOR DELIVERY': 'Out for delivery', 'OUT FOR PICKUP': 'Return collection in progress', 'PICKUP SCHEDULED': 'Pickup scheduled',
+    'AWB ASSIGNED': 'Dispatch arranged', NEW: 'Preparing your order', CREATED: 'Preparing your order', UNDELIVERED: 'Delivery needs another attempt'
   };
   return labels[status] || 'Update in progress';
 }

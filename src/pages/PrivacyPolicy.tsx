@@ -25,7 +25,7 @@ export default function PrivacyPolicy() {
           <p>We use information to register and authenticate customers, operate our website and app, show relevant products, manage carts and wishlists, process purchases and payments, fulfil and track deliveries, administer rewards, handle returns and refunds, respond to support requests, secure our services, prevent fraud and comply with legal obligations.</p>
         </Section>
         <Section title="3. Service providers and data sharing">
-          <p>Information needed to deliver services may be processed by our payment processor (including Razorpay), shipment and logistics partners (including Shiprocket and assigned couriers), cloud hosting and infrastructure providers, and authorised support providers. We provide only the information reasonably needed for the relevant purpose. Providers may apply their own privacy notices where they act independently.</p>
+          <p>Information needed to deliver services may be processed by our payment processor (including Razorpay), delivery and logistics service providers when needed for fulfilment, cloud hosting and infrastructure providers, and authorised support providers. We provide only the information reasonably needed for the relevant purpose. Providers may apply their own privacy notices where they act independently.</p>
           <p>We may disclose information if legally required, to protect users and the service, or as directed by you. We do not treat order fulfilment or payment processing as permission to use your personal information for unrelated purposes.</p>
         </Section>
         <Section title="4. Security">
